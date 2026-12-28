@@ -1,0 +1,9 @@
+# patch e texturas vao so no zip da release; nunca ISO no git
+*.zip
+*.xdelta
+*.iso
+*.cso
+patch/
+texturas/
+para_anexar_4/
+post_romhacking.txt

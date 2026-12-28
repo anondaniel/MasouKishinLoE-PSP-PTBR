@@ -1,0 +1,61 @@
+﻿SUPER ROBOT TAISEN OG SAGA: MASOU KISHIN - THE LORD OF ELEMENTAL (PSP, 2012) - TRADUÇÃO PARA PORTUGUÊS DO BRASIL
+Versão 1.0
+
+Tradução PT-BR: anondaniel
+
+
+ESTADO
+------
+versão 1.0, história traduzida do início ao fim. Uma rota zerada no Switch (PPSSPP); as outras rotas estão traduzidas, mas ainda não foram jogadas até o fim.
+
+
+O QUE FOI TRADUZIDO
+-------------------
+- Diálogos da história, em todas as rotas, e falas de combate.
+- Menus, status, espíritos, objetivos, glossário e textos de salvamento.
+- Títulos de fase, narrações, abertura, tela de título e nomes das cenas da galeria.
+- Fonte com acentos (á, à, â, ã, é, ê, í, ó, ô, õ, ú, ü, ç).
+
+
+LIMITAÇÕES
+----------
+- Nomes de robôs e golpes em inglês, como na tradução do Kapt.
+- Os menus em negrito precisam do pacote de texturas para mostrar os acentos. Sem ele (PSP real ou outro emulador), aparece um símbolo no lugar da letra. Os diálogos não dependem disso.
+- Na janela de novo nível, o nome do espírito novo aparece em branco, não em amarelo.
+- Testada só no PPSSPP (PC e Switch), não em PSP real.
+
+
+QUAL ISO USAR
+-------------
+UMD japonês ULJS-00445. A versão de download (NPJH50804) não serve.
+
+  original  967868416 bytes  CRC32 15E628F5
+            MD5   5018703465ff6452f5500937186d4fdd
+            SHA-1 7e0459d25b3f5031ee66198917a3a20e2d962315
+  depois    984903680 bytes  CRC32 8FD28A85
+            MD5   a54e6b94221c1090cc26956b4208014b
+            SHA-1 d8fec630caf7832f79e0790c6d8089aeef9f7644
+
+
+COMO APLICAR
+------------
+1. Faça uma cópia da ISO japonesa original.
+2. Aplique patch/MasouKishinLoE_PSP_PTBR_v1.0.xdelta com o xdelta3 ou o Delta Patcher:
+   xdelta3 -d -s ULJS-00445.iso MasouKishinLoE_PSP_PTBR_v1.0.xdelta MasouKishin_PTBR.iso
+   Não aplique o patch em inglês antes; ele já está incluído.
+3. Confira o MD5 do resultado com a tabela acima.
+
+
+TEXTURAS (acentos dos menus, título e abertura)
+-----------------------------------------------
+1. Copie a pasta texturas/ULJS00445 para PSP/TEXTURES/ do cartão de memória do PPSSPP.
+   No Switch: switch/ppsspp/config/ppsspp/PSP/TEXTURES/
+2. No PPSSPP, ligue "Substituir texturas" (Replace textures) nas opções de gráficos.
+Comece pelo menu do jogo, não por um estado salvo antigo do emulador.
+
+
+CRÉDITOS
+--------
+tradução PT-BR: anondaniel. Base em inglês e hacking: Kapt (v1.13 UMD). Jogo original: Winky Soft, B.B. Studio e Bandai Namco Games.
+
+Este pacote não contém a ISO.
